@@ -11,6 +11,7 @@ from ..app.database import engine,session_local,get_db
 from sqlalchemy.orm import Session
 from ..app import oauth2
 
+
 routers=APIRouter(prefix="/posts",tags=["posts"])
 
 my_posts=[{"title":"food","content":"I love pizza","id":1},{"title":"car","content":"I love carz","id":2}]
